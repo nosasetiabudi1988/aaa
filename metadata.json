@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Lesson Planner",
+  "description": "An AI-powered application for teachers to generate dynamic and engaging lesson plans. Input a topic, grade level, and objectives to receive a comprehensive, structured lesson plan complete with activities, assessments, and multimedia resources.",
+  "requestFramePermissions": []
+}
